@@ -20,9 +20,6 @@ Sushi Gateway consists of 2 components:
 | Sushi Proxy   | The core API Gateway functionality handling API request routing, load balancing, and the modular plugin architecture, enabling configurable policies. |
 | Sushi Manager | Frontend interface to allow administrators to view and manage gateway configurations.                                                                 |
 
-Sushi Proxy – which contains all the backend logic related to API request routing, upstream API load balancing, as well as the modular plugin architecture, which allows configurable policies/plugins to be attached to the API gateway.
-
-Sushi Manager – which contains the user interface to view gateway information and metrics, as well as manage configuration (only for “db” persistence) of the gateway.
 
 
 
