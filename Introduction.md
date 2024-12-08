@@ -10,8 +10,9 @@ This modularity allows users to add, remove, or adjust functionalities easily th
 
 On the other hand, the Infinity symbol represents an infinite amount of API policy customization, allowing administrators to tailor fine-grained policies.
 
+# Components
 
-It contains 2 components: 
+Sushi Gateway consists of 2 components: 
 
 Sushi Proxy – which contains all the backend logic related to API request routing, upstream API load balancing, as well as the modular plugin architecture, which allows configurable policies/plugins to be attached to the API gateway.
 
