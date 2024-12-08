@@ -1,4 +1,3 @@
-Welcome to the Sushi Gateway wiki! The wiki is a one-stop location for all information related to the gateway and configuration.
 
 # Sushi Gateway
 
